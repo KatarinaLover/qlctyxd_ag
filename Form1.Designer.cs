@@ -31,12 +31,12 @@
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.hệThốngToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.danhMụcToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.báoCáoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.quanlynhanvienToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.quanlykhoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.quanlyvattuvathietbiToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.quanlynhacungcapToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.quanlykhachhangToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.báoCáoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -70,16 +70,10 @@
             this.danhMụcToolStripMenuItem.Size = new System.Drawing.Size(74, 20);
             this.danhMụcToolStripMenuItem.Text = "Danh mục";
             // 
-            // báoCáoToolStripMenuItem
-            // 
-            this.báoCáoToolStripMenuItem.Name = "báoCáoToolStripMenuItem";
-            this.báoCáoToolStripMenuItem.Size = new System.Drawing.Size(61, 20);
-            this.báoCáoToolStripMenuItem.Text = "Báo cáo";
-            // 
             // quanlynhanvienToolStripMenuItem
             // 
             this.quanlynhanvienToolStripMenuItem.Name = "quanlynhanvienToolStripMenuItem";
-            this.quanlynhanvienToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.quanlynhanvienToolStripMenuItem.Size = new System.Drawing.Size(203, 22);
             this.quanlynhanvienToolStripMenuItem.Text = "Quản lý nhân viên";
             // 
             // quanlykhoToolStripMenuItem
@@ -106,13 +100,18 @@
             this.quanlykhachhangToolStripMenuItem.Size = new System.Drawing.Size(203, 22);
             this.quanlykhachhangToolStripMenuItem.Text = "Quản lý khách hàng";
             // 
+            // báoCáoToolStripMenuItem
+            // 
+            this.báoCáoToolStripMenuItem.Name = "báoCáoToolStripMenuItem";
+            this.báoCáoToolStripMenuItem.Size = new System.Drawing.Size(61, 20);
+            this.báoCáoToolStripMenuItem.Text = "Báo cáo";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.menuStrip1);
-            this.MainMenuStrip = this.menuStrip1;
             this.Name = "Form1";
             this.Text = "Form1";
             this.menuStrip1.ResumeLayout(false);
